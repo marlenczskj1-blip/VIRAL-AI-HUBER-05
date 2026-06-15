@@ -1,0 +1,6 @@
+{
+  "name": "Funil de Vendas SaaS",
+  "description": "Funil de Vendas Premium de 4 páginas (HTML purista)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
